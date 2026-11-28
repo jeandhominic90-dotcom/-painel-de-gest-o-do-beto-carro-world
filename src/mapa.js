@@ -1,3 +1,87 @@
+
+const servicosEsquerda = [
+    { icone: "🤠", nome: "Silhueta do Beto Carrero" },
+    { icone: "🚻", nome: "Sanitário" },
+    { icone: "👨‍👧", nome: "Sanitário Familiar" },
+    { icone: "👶", nome: "Fraldário" },
+    { icone: "$", nome: "Banco Bradesco" },
+    { icone: "📷", nome: "Serviço de Fotos" },
+    { icone: "♿", nome: "Cadeira de Rodas" },
+    { icone: "➕", nome: "Farmácia / Ambulatório" }
+];
+
+const servicosDireita = [
+    { icone: "🔑", nome: "Guarda-volumes" },
+    { icone: "🛵", nome: "Scooter Vip e Carrinhos de Bebê" },
+    { icone: "🍴", nome: "Alimentação" },
+    { icone: "🍿", nome: "Pipoca" },
+    { icone: "🍦", nome: "Sobremesas" },
+    { icone: "🎟️", nome: "Bilheterias" },
+    { icone: "🔌", nome: "Totem de Recarga" }
+];
+
+const atracoesAltura = [
+    { codigo: "C5", nome: "Montanha-russa Dum-Dum", altura: "0,80m", cor: "#75451F" },
+    { codigo: "C2", nome: "Raskapuska", altura: "0,80m", cor: "#75451F" },
+    { codigo: "C4", nome: "Betinho Carrero 2D", altura: "1,10m", cor: "#75451F" },
+    { codigo: "C15", nome: "Rebuliço", altura: "1,20m", cor: "#75451F" },
+
+    { codigo: "N4", nome: "Super Soaker Splash", altura: "0,90m", cor: "#17243B" },
+    { codigo: "N1", nome: "Spin Blast", altura: "1,20m", cor: "#17243B" },
+
+    { codigo: "H4", nome: "Hot Wheels Turbo Drive", altura: "0,95m", cor: "#F5D900" },
+    { codigo: "H2", nome: "Hot Wheels Big Drop", altura: "1,30m", cor: "#F5D900" },
+
+    { codigo: "G1", nome: "Tigor Mountain", altura: "0,95m", cor: "#F28C00" },
+    { codigo: "M5", nome: "Madagascar Crazy River Adventure!", altura: "1,05m", cor: "#F28C00" },
+    { codigo: "G4", nome: "Autopista", altura: "1,10m", cor: "#F28C00" },
+
+    { codigo: "P2", nome: "Barco Pirata", altura: "1,20m", cor: "#762A8D" },
+
+    { codigo: "R4", nome: "Star Mountain", altura: "1,20m", cor: "#D71920" },
+    { codigo: "R7", nome: "FireWhip", altura: "1,30m", cor: "#D71920" },
+    { codigo: "R9", nome: "Tchibum", altura: "1,30m", cor: "#D71920" }
+];
+
+const iconesImportantes = [
+    {
+        icone: "show",
+        nome: "Show",
+        descricao: "Indica os shows do parque."
+    },
+    {
+        icone: "dinomagic",
+        nome: "Percurso DinoMagic",
+        descricao: "Indica o Percurso DinoMagic."
+    },
+    {
+        icone: "altura",
+        nome: "Restrição de altura",
+        descricao: "Atrações com restrição de altura mínima e máxima."
+    },
+    {
+        icone: "pago",
+        nome: "Atrações pagas separadamente",
+        descricao: "Indica atrações que precisam ser pagas separadamente."
+    },
+    {
+        icone: "restricao",
+        nome: "Atenção às restrições",
+        descricao: "Brinquedos proibidos para cardíacos, gestantes ou pessoas com problemas relacionados a emoções fortes. Fique atento às orientações ao ingressar em cada brinquedo."
+    },
+    {
+        icone: "horario",
+        nome: "Verifique o horário",
+        descricao: "Verifique o horário na atração."
+    },
+    {
+        icone: "criancas",
+        nome: "Brinquedos para crianças",
+        descricao: "Indica brinquedos para crianças."
+    }
+];
+
+
 const dadosParque = {
     P: {
         nome: "Ilha dos Piratas",
@@ -167,8 +251,6 @@ const dadosParque = {
 };
 
 
-
-
 const botoesAreas = {
     0: "F",
     1: "G",
@@ -196,8 +278,6 @@ const botoesAreas = {
 };
 
 
-
-
 const nomesBotoes = {
     0: "Terra da Fantasia",
     1: "Shrek",
@@ -222,7 +302,6 @@ const nomesBotoes = {
     20: "Nerf Mania",
     21: "Terra da Fantasia",
 };
-
 
 
 function buscarAtracaoOuArea(valor) {
@@ -254,7 +333,6 @@ function buscarAtracaoOuArea(valor) {
 
     return null;
 }
-
 
 
 function prepararModal() {
@@ -294,8 +372,6 @@ function prepararModal() {
 }
 
 
-
-
 function clik_atracao(elementoOuValor) {
     let numero = elementoOuValor;
 
@@ -308,8 +384,7 @@ function clik_atracao(elementoOuValor) {
     }
 
     numero = String(numero ?? "").trim();
-    console.log( numero);
-    
+    console.log(numero);
 
     const codigoArea = botoesAreas[numero];
 
@@ -336,14 +411,9 @@ function clik_atracao(elementoOuValor) {
     const nomeBotao = nomesBotoes[numero];
 
     console.log(numero);
-    
-
-    console.log(titulo );
+    console.log(titulo);
     console.log(nomeBotao);
     console.log(area);
-    
-    
-    
 
     if (titulo) {
         titulo.textContent = nomeBotao || area.nome;
@@ -364,14 +434,12 @@ function clik_atracao(elementoOuValor) {
     if (lista) {
         lista.replaceChildren();
 
-        area.atracoes.forEach(function(atracao) {
+        area.atracoes.forEach(function (atracao) {
             const item = document.createElement("li");
             item.textContent = atracao;
             lista.appendChild(item);
         });
     }
-
-   
 
     janela.style.display = "flex";
     janela.setAttribute("aria-hidden", "false");
@@ -390,12 +458,8 @@ function clik_atracao(elementoOuValor) {
     }
 
     console.log("Área selecionada:", area.nome);
-
     console.log(elementoOuValor);
-    
 }
-
-
 
 
 function fecharJanela() {
@@ -408,9 +472,7 @@ function fecharJanela() {
 }
 
 
-
-
-document.addEventListener("click", function(evento) {
+document.addEventListener("click", function (evento) {
     const janela = document.getElementById("janela-atracao");
 
     if (!janela) {
@@ -423,15 +485,11 @@ document.addEventListener("click", function(evento) {
 });
 
 
-
-
-document.addEventListener("keydown", function(evento) {
+document.addEventListener("keydown", function (evento) {
     if (evento.key === "Escape") {
         fecharJanela();
     }
 });
-
-
 
 
 function abrir_mapa() {
@@ -442,14 +500,12 @@ function abrir_mapa() {
 }
 
 
-
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     const mapa = document.getElementById("div-mapa");
 
     if (mapa) {
-        mapa.addEventListener("click", function(evento) {
+        mapa.addEventListener("click", function (evento) {
 
-            
             if (
                 evento.target instanceof Element &&
                 evento.target.closest(".btn-atracoes")
@@ -476,13 +532,182 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 });
 
+
 function clik_inportantes() {
-document.getElementById("janela-info").style.display = "flex";
-document.getElementById("janela-info").setAttribute("aria-hidden", "false");
-    
+    document.getElementById("janela-info").style.display = "flex";
+    document.getElementById("janela-info").setAttribute("aria-hidden", "false");
 }
 
-function fechar(){
-document.getElementById("janela-info").style.display = "none";
-document.getElementById("janela-info").setAttribute("aria-hidden", "true");    
+
+function fechar() {
+    document.getElementById("janela-info").style.display = "none";
+    document.getElementById("janela-info").setAttribute("aria-hidden", "true");
 }
+
+
+function clik_altura() {
+    document.getElementById("janela-altura").style.display = "flex";
+    document.getElementById("janela-altura").setAttribute("aria-hidden", "false");
+}
+
+
+function fecharAltura() {
+    document.getElementById("janela-altura").style.display = "none";
+    document.getElementById("janela-altura").setAttribute("aria-hidden", "true");
+}
+
+
+function clik_servicos() {
+    document.getElementById("janela-servicos").style.display = "flex";
+    document.getElementById("janela-servicos").setAttribute("aria-hidden", "false");
+}
+
+
+function fecharServicos() {
+    document.getElementById("janela-servicos").style.display = "none";
+    document.getElementById("janela-servicos").setAttribute("aria-hidden", "true");
+}
+
+
+
+
+function carregarIconesImportantes() {
+    const lista = document.getElementById("lista-info");
+
+    if (!lista) {
+        console.error("Elemento lista-info não encontrado no HTML.");
+        return;
+    }
+
+    lista.innerHTML = "";
+
+    iconesImportantes.forEach(item => {
+        const li = document.createElement("li");
+
+        const nome = document.createElement("strong");
+        nome.textContent = item.nome;
+
+        const descricao = document.createElement("p");
+        descricao.textContent = item.descricao;
+
+        li.appendChild(nome);
+        li.appendChild(descricao);
+
+        lista.appendChild(li);
+    });
+}
+
+
+
+
+function carregarAtracoesAltura() {
+    const lista = document.getElementById("lista-altura");
+
+    if (!lista) {
+        console.error("Elemento lista-altura não encontrado no HTML.");
+        return;
+    }
+
+    lista.innerHTML = "";
+
+    atracoesAltura.forEach(item => {
+        const li = document.createElement("li");
+
+        const codigo = document.createElement("span");
+        codigo.textContent = item.codigo;
+
+        codigo.style.backgroundColor = item.cor;
+        codigo.style.color = "#ffffff";
+        codigo.style.padding = "4px 9px";
+        codigo.style.borderRadius = "20px";
+        codigo.style.fontWeight = "bold";
+        codigo.style.display = "inline-block";
+        codigo.style.marginRight = "8px";
+
+        const nome = document.createElement("strong");
+        nome.textContent = item.nome;
+
+        const altura = document.createElement("span");
+        altura.textContent = " - " + item.altura;
+
+        li.appendChild(codigo);
+        li.appendChild(nome);
+        li.appendChild(altura);
+
+        lista.appendChild(li);
+    });
+}
+
+
+
+
+function carregarServicos() {
+    const listaEsquerda = document.getElementById("lista-servicos-esquerda");
+    const listaDireita = document.getElementById("lista-servicos-direita");
+
+    if (!listaEsquerda || !listaDireita) {
+        console.error("Listas de serviços não encontradas no HTML.");
+        return;
+    }
+
+    listaEsquerda.innerHTML = "";
+    listaDireita.innerHTML = "";
+
+    servicosEsquerda.forEach(item => {
+        const li = document.createElement("li");
+
+        const icone = document.createElement("span");
+        icone.textContent = item.icone;
+
+        const nome = document.createElement("span");
+        nome.textContent = " " + item.nome;
+
+        li.appendChild(icone);
+        li.appendChild(nome);
+
+        listaEsquerda.appendChild(li);
+    });
+
+    servicosDireita.forEach(item => {
+        const li = document.createElement("li");
+
+        const icone = document.createElement("span");
+        icone.textContent = item.icone;
+
+        const nome = document.createElement("span");
+        nome.textContent = " " + item.nome;
+
+        li.appendChild(icone);
+        li.appendChild(nome);
+
+        listaDireita.appendChild(li);
+    });
+}
+
+
+
+
+document.addEventListener("click", function (evento) {
+    if (!(evento.target instanceof Element)) {
+        return;
+    }
+
+    const botao = evento.target.closest("button");
+
+    if (!botao) {
+        return;
+    }
+
+    if (botao.id === "btn-icones_inportantes") {
+        carregarIconesImportantes();
+    }
+
+    if (botao.id === "btn-altura-minima") {
+        carregarAtracoesAltura();
+    }
+
+    if (botao.id === "btn-servicos") {
+        carregarServicos();
+    }
+
+}, true);
