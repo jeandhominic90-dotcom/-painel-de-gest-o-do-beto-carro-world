@@ -115,7 +115,7 @@ header h1 {
 
 #mapa-06 {
     height: 12%;
-    border: 1px solid rgba(255, 166, 0, 0.948);
+    border: 1px solid rgba(255, 166, 0, 0);
 }
 
 
@@ -185,7 +185,7 @@ header h1 {
 }
 
 #btn_atracao05 {
-    top: 21%;
+    top: 21.2%;
     left: 48.6%;
     scale: 0.9;
 }
@@ -216,8 +216,8 @@ header h1 {
 
 #btn_atracao10 {
     top: 16%;
-    left: 5.5%;
-    scale: 0.8;
+    left: 5.1%;
+    scale: 0.7;
 }
 
 #btn_atracao11 {
@@ -374,16 +374,23 @@ header h1 {
 
 
 .modal-info h2 {
-    color: #af2718;
+    color: #280ebb;
     text-align: center;
     margin-bottom: 15px;
 }
 
 
-.modal-info h3 {
-   text-align: center;
+#titulo-altura{
+    color: #d43508;
+    text-align: center;
     margin-bottom: 15px;
-    color: #0a30ee;
+}
+
+
+#titulo-icones_inportantes{
+    color: #e6740a;
+    text-align: center;
+    margin-bottom: 15px;
 }
 
 
@@ -558,6 +565,82 @@ header h1 {
     }
 }
 
+.colunas-servicos{
+    display: flex;
+    gap: 14px;
+}
 
 
 
+#lista-servicos-direita li, #lista-servicos-esquerda li{
+list-style-type: none;
+}
+
+#lista-altura li{
+list-style-type: none
+}
+
+#lista-info li{
+list-style-type: none;
+}
+
+.colunas-esquerda li{
+    list-style-type: none;
+    margin: 15px;
+}
+
+.marom{
+    background-color: rgb(125, 23, 23);
+    color: #fff;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.azul{
+    background-color: rgb(17, 2, 129);
+    color: #fff;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.amarelo_vermelho{
+    background-color: #FFD700;
+    color: #d43508;
+    border: 2px solid #d43508;
+    border-radius: 20px;
+    padding: 5px 
+}
+
+.laranja{
+    background-color: #ea8c35;
+    color: #fff; 
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.roxo{
+    background-color: #c62cf4;
+    color: #fff; 
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.vermelho{
+    background-color: #ec0707;
+    color: #fff; 
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.laranja_oscuro{
+    background-color: #c54606;
+    color: #fff; 
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.header_modal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

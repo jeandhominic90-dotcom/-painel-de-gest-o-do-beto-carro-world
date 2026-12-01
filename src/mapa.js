@@ -1,6 +1,6 @@
 
 const servicosEsquerda = [
-    { icone: "🤠", nome: "Silhueta do Beto Carrero" },
+    { icone: "🤠", nome: "Produtos do Beto Carrero" },
     { icone: "🚻", nome: "Sanitário" },
     { icone: "👨‍👧", nome: "Sanitário Familiar" },
     { icone: "👶", nome: "Fraldário" },
@@ -20,28 +20,7 @@ const servicosDireita = [
     { icone: "🔌", nome: "Totem de Recarga" }
 ];
 
-const atracoesAltura = [
-    { codigo: "C5", nome: "Montanha-russa Dum-Dum", altura: "0,80m", cor: "#75451F" },
-    { codigo: "C2", nome: "Raskapuska", altura: "0,80m", cor: "#75451F" },
-    { codigo: "C4", nome: "Betinho Carrero 2D", altura: "1,10m", cor: "#75451F" },
-    { codigo: "C15", nome: "Rebuliço", altura: "1,20m", cor: "#75451F" },
 
-    { codigo: "N4", nome: "Super Soaker Splash", altura: "0,90m", cor: "#17243B" },
-    { codigo: "N1", nome: "Spin Blast", altura: "1,20m", cor: "#17243B" },
-
-    { codigo: "H4", nome: "Hot Wheels Turbo Drive", altura: "0,95m", cor: "#F5D900" },
-    { codigo: "H2", nome: "Hot Wheels Big Drop", altura: "1,30m", cor: "#F5D900" },
-
-    { codigo: "G1", nome: "Tigor Mountain", altura: "0,95m", cor: "#F28C00" },
-    { codigo: "M5", nome: "Madagascar Crazy River Adventure!", altura: "1,05m", cor: "#F28C00" },
-    { codigo: "G4", nome: "Autopista", altura: "1,10m", cor: "#F28C00" },
-
-    { codigo: "P2", nome: "Barco Pirata", altura: "1,20m", cor: "#762A8D" },
-
-    { codigo: "R4", nome: "Star Mountain", altura: "1,20m", cor: "#D71920" },
-    { codigo: "R7", nome: "FireWhip", altura: "1,30m", cor: "#D71920" },
-    { codigo: "R9", nome: "Tchibum", altura: "1,30m", cor: "#D71920" }
-];
 
 const iconesImportantes = [
     {
@@ -584,7 +563,7 @@ function carregarIconesImportantes() {
     iconesImportantes.forEach(item => {
         const li = document.createElement("li");
 
-        const nome = document.createElement("strong");
+        const nome = document.createElement("span");
         nome.textContent = item.nome;
 
         const descricao = document.createElement("p");
@@ -599,44 +578,6 @@ function carregarIconesImportantes() {
 
 
 
-
-function carregarAtracoesAltura() {
-    const lista = document.getElementById("lista-altura");
-
-    if (!lista) {
-        console.error("Elemento lista-altura não encontrado no HTML.");
-        return;
-    }
-
-    lista.innerHTML = "";
-
-    atracoesAltura.forEach(item => {
-        const li = document.createElement("li");
-
-        const codigo = document.createElement("span");
-        codigo.textContent = item.codigo;
-
-        codigo.style.backgroundColor = item.cor;
-        codigo.style.color = "#ffffff";
-        codigo.style.padding = "4px 9px";
-        codigo.style.borderRadius = "20px";
-        codigo.style.fontWeight = "bold";
-        codigo.style.display = "inline-block";
-        codigo.style.marginRight = "8px";
-
-        const nome = document.createElement("strong");
-        nome.textContent = item.nome;
-
-        const altura = document.createElement("span");
-        altura.textContent = " - " + item.altura;
-
-        li.appendChild(codigo);
-        li.appendChild(nome);
-        li.appendChild(altura);
-
-        lista.appendChild(li);
-    });
-}
 
 
 
@@ -696,14 +637,6 @@ document.addEventListener("click", function (evento) {
 
     if (!botao) {
         return;
-    }
-
-    if (botao.id === "btn-icones_inportantes") {
-        carregarIconesImportantes();
-    }
-
-    if (botao.id === "btn-altura-minima") {
-        carregarAtracoesAltura();
     }
 
     if (botao.id === "btn-servicos") {
