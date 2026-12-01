@@ -1,6 +1,6 @@
 
 const servicosEsquerda = [
-    { icone: "🤠", nome: "Produtos do Beto Carrero" },
+    { icone: "🤠", nome: "produto do Beto Carrero" },
     { icone: "🚻", nome: "Sanitário" },
     { icone: "👨‍👧", nome: "Sanitário Familiar" },
     { icone: "👶", nome: "Fraldário" },
@@ -563,7 +563,7 @@ function carregarIconesImportantes() {
     iconesImportantes.forEach(item => {
         const li = document.createElement("li");
 
-        const nome = document.createElement("span");
+        const nome = document.createElement("strong");
         nome.textContent = item.nome;
 
         const descricao = document.createElement("p");
@@ -575,6 +575,7 @@ function carregarIconesImportantes() {
         lista.appendChild(li);
     });
 }
+
 
 
 
@@ -638,6 +639,12 @@ document.addEventListener("click", function (evento) {
     if (!botao) {
         return;
     }
+
+    if (botao.id === "btn-icones_inportantes") {
+        carregarIconesImportantes();
+    }
+
+    
 
     if (botao.id === "btn-servicos") {
         carregarServicos();
