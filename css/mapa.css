@@ -115,7 +115,7 @@ header h1 {
 
 #mapa-06 {
     height: 12%;
-    border: 1px solid rgba(255, 166, 0, 0.948);
+    border: 1px solid rgba(255, 166, 0, 0);
 }
 
 
@@ -357,7 +357,6 @@ header h1 {
     position: relative;
 
     width: 100%;
-    max-width: 550px;
     max-height: 85vh;
 
     overflow-y: auto;
@@ -373,17 +372,13 @@ header h1 {
 }
 
 
-.modal-info h2 {
-    color: #af2718;
-    text-align: center;
-    margin-bottom: 15px;
-}
+
 
 
 .modal-info h3 {
    text-align: center;
     margin-bottom: 15px;
-    color: #0a30ee;
+   
 }
 
 
@@ -530,6 +525,74 @@ header h1 {
     background-color: #922b21;
 }
 
+#lista-info li{
+    list-style-type: none;
+}
+
+.title_info{
+    color: #ec5808;
+}
+
+#titulo-servicos{
+    color: blue;
+}
+
+#lista-servicos-esquerda li , #lista-servicos-direita li{
+    list-style-type: none;
+}
+
+.colunas-servicos{
+    display: flex;
+    justify-content: center;
+}
+
+#coluna_direita li{
+    list-style-type: none;
+}
+
+.marrom{
+    background-color: #420d07;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.azul{background-color: #020e8d;
+    color: #fff;
+    border-radius: 10px;
+}
+.amarelo_vernmelho{
+    background-color: #FFD700;
+    color: #b9200f;
+    border: 1 solid #b9200f;
+    border-radius: 9px;
+}
+
+.laranja{
+    background-color: #e27b44;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.laranja_oscuro{
+    background-color: #ec5808;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.roxo{
+    background-color: #7a049eeb;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.vermelho{
+    background-color: #e0200b;
+    color: #fff;
+    border-radius: 10px;
+}
+
+
+
 
 
 
@@ -560,4 +623,50 @@ header h1 {
 
 
 
+#lista-atracoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+#lista-atracoes ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#lista-atracoes li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+
+#lista-atracoes li span:first-child {
+    width: 23px;
+    height: 23px;
+    min-width: 23px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.titulo-atracoes {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto 15px;
+    position: relative;
+    top: -25px;
+    color: #c52212;
+    font-size: 30px;
+    font-weight: bold;
+}
 
