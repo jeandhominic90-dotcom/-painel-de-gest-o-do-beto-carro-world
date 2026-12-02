@@ -135,14 +135,14 @@
             <div id="mapa-06">
 
                 <button id="btn-icones_inportantes" onclick="clik_inportantes()" class="btn-info"
-                    aria-label="icones Inportantes">
+                    aria-label="icones Inportantes">➕
                 </button>
 
                 <button id="btn-altura-minima" onclick="clik_altura()" class="btn-info"
-                    aria-label="Atrações com Restrição de Altura">
+                    aria-label="Atrações com Restrição de Altura">➕
                 </button>
 
-                <button id="btn-servicos" onclick="clik_servicos()" class="btn-info" aria-label="Serviços">
+                <button id="btn-servicos" onclick="clik_servicos()" class="btn-info" aria-label="Serviços">➕
                 </button>
             </div>
 
@@ -164,7 +164,9 @@
 
                 <h2 id="titulo-info"></h2>
 
-                <h3 class="title_info">icones inportantes</h3>
+                <h3 class="title_info">
+                icones inportantes
+                </h3>
 
                 <ul id="lista-info"></ul>
 
@@ -176,7 +178,7 @@
         <div id="janela-altura" class="modal" role="dialog" aria-modal="true" aria-hidden="true"
             aria-labelledby="titulo-altura">
 
-            <div class="modal-info">
+            <div id="modal_altura" class="modal-info">
 
                 <button type="button" class="fechar" onclick="fecharAltura()" aria-label="Fechar janela">
                     ✖
@@ -187,7 +189,7 @@
                 </h2>
 
 
-                <div id="lista-atracoes">
+                <div id="lista-atracoes-altura">
 
 
                     <ul id="coluna_direita">
@@ -231,7 +233,7 @@
         <div id="janela-servicos" class="modal" role="dialog" aria-modal="true" aria-hidden="true"
             aria-labelledby="titulo-servicos">
 
-            <div class="modal-info">
+            <div id="modal_servicos" class="modal-info">
 
                 <button type="button" class="fechar" onclick="fecharServicos()" aria-label="Fechar janela">
                     ✖

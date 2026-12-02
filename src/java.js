@@ -43,7 +43,7 @@ function cadastrar_cliente() {
     let codigo_barra;
     if (!codigo_barra) {
         do {
-            codigo_barra = 1 //gerarCodigoBarras();
+            codigo_barra = gerarCodigoBarras();
         } while (codigoExiste(codigo_barra));
     }
 
@@ -69,7 +69,7 @@ function cadastrar_cliente() {
 
 
     mostrarMensagemCliente(`Cliente ${nome} cadastrado. Código de barras: ${codigo_barra}`, false)
-    // atualizarResumo()
+    atualizarTabela_clientes()
 }
 
 
